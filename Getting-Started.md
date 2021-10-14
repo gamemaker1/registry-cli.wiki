@@ -1,6 +1,3 @@
-
-## Getting Started
-
 Run the following command in a directory where you wish to setup the registry.
 For this example, we will use `~/Registries/example/`. (`~` is short form for
 the user's home directory).
