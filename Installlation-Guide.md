@@ -13,6 +13,18 @@ recommended that you use `git-bash`, which you can install from
 Type `echo Hi` in the terminal once it is installed. If installed correctly, you
 should see `Hi` appear when you hit enter.
 
+### Git
+
+Installation instructions for Git can be found
+[here](https://github.com/git-guides/install-git).
+
+Run `git --version` in the terminal if `git` has been installed correctly:
+
+```sh
+$ git --version
+git version 2.33.0
+```
+
 ### NodeJS
 
 Installation instructions for NodeJS can be found
