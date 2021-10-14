@@ -72,3 +72,15 @@ $ npm install --global registry-cli
 
 > In case you encounter a permission denied/access denied error here, prefix the
 > command with `sudo`: `sudo npm install --global registry-cli`.
+
+To check if the Registry CLI has been installed correctly, run:
+
+```
+$ registry --help
+```
+
+This should show you all the commands you can execute using the CLI.
+
+## Next Steps
+
+Now that you have the Registry CLI running, you can go through the [getting started guide](https://github.com/gamemaker1/registry-cli/wiki/Getting-Started).
