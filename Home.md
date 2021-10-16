@@ -1,4 +1,4 @@
-Welcome to the `registry-cli` wiki!
+## Documentation Moved
 
-- [Installation instructions](https://github.com/gamemaker1/registry-cli/wiki/Installlation-Guide)
-- [Getting started](https://github.com/gamemaker1/registry-cli/wiki/Getting-Started)
+- [Installation Instructions](https://github.com/gamemaker1/registry-cli/blob/main/docs/installation.md)
+- [Getting Started Guide](https://github.com/gamemaker1/registry-cli/blob/main/docs/getting-started.md)
